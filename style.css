@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: url("https://source.unsplash.com/1600x900/?weather,sky") no-repeat center center/cover;
+}
+
+.weather-app {
+  background: #ffffffcc;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+/*Search Section*/
+.search-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-section input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+.search-section button {
+  padding: 10px 15px;
+  border: none;
+  background: #4facfe;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: 0.3s;
+}
+
+.search-section button:hover {
+  background-color: #007bff;
+}
+
+/*Weather Display*/
+.weather-display h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.weather-display h3 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.weather-display p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.weather-display img {
+  width: 80px;
+  margin: 10px 0;
+}
+
+/*Error Message*/
+.error-message {
+  color: red;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/*Footer*/
+footer {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #555;
+}
